@@ -1,5 +1,7 @@
 # olsync
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/olsync/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/olsync)
+
 Sync a local folder to an Overleaf project every time you save a file. Works on free Overleaf accounts.
 
 It is one small Python script on top of [olcli](https://github.com/aloth/olcli), which does all the talking to Overleaf. olsync only adds the missing piece: it watches the folder and runs `olcli sync` when files change.
