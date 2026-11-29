@@ -1,6 +1,7 @@
 # olsync
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/olsync/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/olsync)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17256/badge)](https://www.bestpractices.dev/projects/17256)
 
 Sync a local folder to an Overleaf project every time you save a file. Works on free Overleaf accounts.
 
